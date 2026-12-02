@@ -1,10 +1,10 @@
 
-    
 import java.util.*;
 
 public class Subsets2 {
 
     static List<List<Integer>> ans = new ArrayList<>();
+
     static List<Integer> temp = new ArrayList<>();
 
     static void solve(int[] nums, int index) {
