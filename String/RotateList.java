@@ -9,7 +9,7 @@ class RotateList {
             this.data = data;
         }
     }
-
+        
     public static void main(String[] args) {
 
         Node head = new Node(1);
