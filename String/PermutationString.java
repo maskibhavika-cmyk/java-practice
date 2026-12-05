@@ -10,7 +10,7 @@ public class PermutationString {
 
         boolean found = false;
 
-        if (s1.length() > s2.length()) {
+        if  (s1.length()  > s2.length()) {
             System.out.println(false);
             return;
         }
