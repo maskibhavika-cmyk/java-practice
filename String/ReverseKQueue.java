@@ -3,9 +3,9 @@ import java.util.*;
 
 public class ReverseKQueue {
 
-    public static void main(String[] args) {
+    public static  void  main(String[] args) {
 
-        Queue<Integer> q = new LinkedList<>();
+        Queue<Integer>  q  = new LinkedList<>();
 
         q.add(1);
         q.add(2);
@@ -23,14 +23,14 @@ public class ReverseKQueue {
         }
 
         // Pop elements and add into queue
-        while (!st.isEmpty()) {
+        while  (!st.isEmpty()) {
             q.add(st.pop());
         }
 
         // Move remaining elements to the end
         int size = q.size() - k;
 
-        for (int i = 0; i < size; i++) {
+        for  (int  i = 0; i < size; i++) {
             q.add(q.remove());
         }
 
