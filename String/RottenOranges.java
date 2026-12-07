@@ -1,0 +1,71 @@
+
+import java.util.*;
+
+public class RottenOranges {
+    public static void main(String[] args) {
+
+        int grid[][] = {
+            {2, 1, 1},
+            {1, 1, 0},
+            {0, 1, 1}
+        };
+
+        int m = grid.length;
+        int n = grid[0].length;
+
+        Queue<int[]> q = new LinkedList<>();
+
+        int fresh = 0;
+        int time = 0;
+
+        for (int i = 0; i < m; i++) {
+            for (int j = 0; j < n; j++) {
+
+                if (grid[i][j] == 2) {
+                    q.add(new int[]{i, j});
+                }
+
+                if (grid[i][j] == 1) {
+                    fresh++;
+                }
+            }
+        }
+
+        int dir[][] = {
+            {-1, 0}, {1, 0},
+            {0, -1}, {0, 1}
+        };
+
+        while (!q.isEmpty() && fresh > 0) {
+
+            int size = q.size();
+            time++;
+
+            for (int i = 0; i < size; i++) {
+
+                int curr[] = q.poll();
+
+                for (int d = 0; d < 4; d++) {
+
+                    int r = curr[0] + dir[d][0];
+                    int c = curr[1] + dir[d][1];
+
+                    if (r >= 0 && c >= 0 && r < m && c < n
+                        && grid[r][c] == 1) {
+
+                        grid[r][c] = 2;
+                        fresh--;
+
+                        q.add(new int[]{r, c});
+                    }
+                }
+            }
+        }
+
+        if (fresh == 0) {
+            System.out.println(time);
+        } else {
+            System.out.println(-1);
+        }
+    }
+}
