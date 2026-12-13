@@ -1,6 +1,6 @@
 
 
-public class Main {
+public class Roman {
     public static void main(String[] args) {
 
         String s = "MCMXCIV";
