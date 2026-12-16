@@ -7,6 +7,6 @@ public static void main(String[] args) {
     System.out.println(s); 
     String t = sc.nextLine();// puri line input leta hai
     System.out.println(t);
-   
+   sc.close();
 }
 }
